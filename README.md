@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # AI Compliance Store Review — Draft Pack
 
 > **DRAFT ONLY — NOT APPROVED, NOT ADOPTED.** This is a working scaffold, not a compliance certification, legal opinion, or guarantee of platform acceptance. No real store has been graded. Do not use this pack to make a live decision until its open decisions and review gates are approved.
